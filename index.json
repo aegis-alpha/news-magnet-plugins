@@ -18,9 +18,14 @@
       "version": "0.1.0",
       "service_min": "release-2026-12-05",
       "service_max": null,
-      "archive_url": "",
-      "archive_sha256": "",
-      "seals": [],
+      "archive_url": "https://raw.githubusercontent.com/aegis-alpha/news-magnet-plugins/main/plugins/polymarket/polymarket-0.1.0.zip",
+      "archive_sha256": "7c92cdb5af2fdb2c151cb395d10c1aa65c9e84520df3d097bb03b6bb9d605777",
+      "seals": [
+        {
+          "key": "a435dab24c5adacd",
+          "signature": "y4et1NBFPIfxFmZu/O9NMzlDZFoIoWm73Pj1CqqIm/7l/Je4kp9QzXyqpCZvk9qLm4l0GY/WTGuBCfffatwSDw=="
+        }
+      ],
       "needs_key": false,
       "paid": false
     }
