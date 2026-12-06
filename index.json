@@ -1,4 +1,28 @@
 {
   "format_version": 1,
-  "entries": []
+  "entries": [
+    {
+      "kind": "polymarket",
+      "title": {
+        "ru": "Polymarket",
+        "en": "Polymarket"
+      },
+      "description": {
+        "ru": "Открытые рынки прогнозов Polymarket по тикерам и событиям (ставка ФРС, выборы, отчёты): вероятность, объём, ликвидность.",
+        "en": "Open Polymarket prediction markets by ticker and by event (Fed rate, elections, earnings): probability, volume, liquidity."
+      },
+      "notes": {
+        "ru": "Читает открытые данные Polymarket без ключа. По условиям Polymarket данные только для личного использования владельца установки: не передавайте и не показывайте их другим. После установки плагин выключен, включите его сами.",
+        "en": "Reads Polymarket's public data with no key. Under Polymarket's terms the data is for the installation owner's personal use only: do not pass it on or show it to others. The plugin is off after install; switch it on yourself."
+      },
+      "version": "0.1.0",
+      "service_min": "release-2026-12-05",
+      "service_max": null,
+      "archive_url": "",
+      "archive_sha256": "",
+      "seals": [],
+      "needs_key": false,
+      "paid": false
+    }
+  ]
 }
