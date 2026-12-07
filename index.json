@@ -28,6 +28,29 @@
       ],
       "needs_key": false,
       "paid": false
+    },
+    {
+      "kind": "hyperliquid",
+      "title": {
+        "ru": "Hyperliquid",
+        "en": "Hyperliquid"
+      },
+      "description": {
+        "ru": "Открытые рынки исходов Hyperliquid: решение ФРС, ценовые рынки по контрактам на акции и другие вопросы «да или нет»: вероятность и объём.",
+        "en": "Open Hyperliquid outcome markets: the Fed decision, price markets on stock contracts and other yes-or-no questions: probability and volume."
+      },
+      "notes": {
+        "ru": "Читает открытые данные Hyperliquid без ключа. Условия Hyperliquid не допускают пользователей из США и Онтарио. После установки плагин выключен, включите его сами.",
+        "en": "Reads Hyperliquid's public data with no key. Hyperliquid's terms keep persons in the United States and Ontario out. The plugin is off after install; switch it on yourself."
+      },
+      "version": "0.1.0",
+      "service_min": "release-2026-12-05",
+      "service_max": null,
+      "archive_url": "",
+      "archive_sha256": "",
+      "seals": [],
+      "needs_key": false,
+      "paid": false
     }
   ]
 }
