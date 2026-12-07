@@ -46,9 +46,14 @@
       "version": "0.1.0",
       "service_min": "release-2026-12-05",
       "service_max": null,
-      "archive_url": "",
-      "archive_sha256": "",
-      "seals": [],
+      "archive_url": "https://raw.githubusercontent.com/aegis-alpha/news-magnet-plugins/main/plugins/hyperliquid/hyperliquid-0.1.0.zip",
+      "archive_sha256": "93ebf4c1117f71173db8bb782b2a605aef56eb5e8475d95f7a43ed2d8203d132",
+      "seals": [
+        {
+          "key": "a435dab24c5adacd",
+          "signature": "zBt8Loucp9lKAvzu/Ar6nggKvutGYiPI7SfY6EN3WMeBd/xZnp3PzuLcAvwJ/IJK5A/eW8SWqC2cE03oY8O6Dg=="
+        }
+      ],
       "needs_key": false,
       "paid": false
     }
